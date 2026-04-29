@@ -1,0 +1,1120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="investigación empresarial, consultoría sector público, capacitación empresarial, desarrollo industrial, MIPyMES, asesoría profesional, México">
+    <meta name="robots" content="index, follow">
+    <meta name="description" content="CINSDEI — Centro de Investigación de Soluciones para el Desarrollo Empresarial e Industrial. Asesoría, capacitación e investigación para el sector público y privado.">
+    <meta name="theme-color" content="#0A3A69">
+    <title>CINSDEI — Soluciones para el Desarrollo Empresarial e Industrial</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="logo.png">
+
+    <!-- Canonical -->
+    <link rel="canonical" href="https://www.cinsdei.org/">
+
+    <!-- Open Graph -->
+    <meta property="og:type"        content="website">
+    <meta property="og:url"         content="https://www.cinsdei.org/">
+    <meta property="og:title"       content="CINSDEI — Soluciones para el Desarrollo Empresarial e Industrial">
+    <meta property="og:description" content="Centro de Investigación de Soluciones para el Desarrollo Empresarial e Industrial. Asesoría, capacitación e investigación para el sector público y privado.">
+    <meta property="og:image"       content="https://www.cinsdei.org/logo.png">
+    <meta property="og:locale"      content="es_MX">
+    <meta property="og:site_name"   content="CINSDEI">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card"        content="summary_large_image">
+    <meta name="twitter:title"       content="CINSDEI — Soluciones para el Desarrollo Empresarial e Industrial">
+    <meta name="twitter:description" content="Centro de Investigación de Soluciones para el Desarrollo Empresarial e Industrial. Asesoría, capacitación e investigación para el sector público y privado.">
+    <meta name="twitter:image"       content="https://www.cinsdei.org/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Work+Sans:wght@400;500;600;700&family=Open+Sans:ital,wght@0,400;0,500;1,400&display=swap">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Work+Sans:wght@400;500;600;700&family=Open+Sans:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/webfonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"></noscript>
+
+    <style>
+        
+        :root {
+            /* Primary colors */
+            --navy:    #0A3A69;   /* Deep Tech Blue */
+            --navy-d:  #008899;   /* Deep Tech Blue dark variant */
+            --teal:    #00C89C;   /* Dynamic Prism Turquoise */
+            --amber:   #F08E00;   /* Warm Prism Amber */
+            /* Neutral / layout */
+            --ice:     #e8f6f3;   /* teal-tinted light bg */
+            --white:   #ffffff;
+            --gray-50: #f7f9fb;
+            --gray-200:#e2e8f0;
+            --gray-500:#64748b;
+            --gray-700:#334155;
+            /* Typography — Inter Bold / Work Sans / Open Sans */
+            --font-h:  'Inter', sans-serif;
+            --font-s:  'Work Sans', sans-serif;
+            --font-b:  'Open Sans', sans-serif;
+            --radius:  12px;
+            --shadow:  0 4px 24px rgba(10,58,105,.10);
+            --shadow-lg:0 12px 48px rgba(10,58,105,.18);
+            --transition: .25s cubic-bezier(.4,0,.2,1);
+        }
+
+        
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; font-size: 16px; }
+        body { font-family: var(--font-b); color: var(--gray-700); background: var(--white); line-height: 1.65; }
+        img  { max-width: 100%; display: block; }
+        a    { color: inherit; text-decoration: none; }
+        ul   { list-style: none; }
+        h1,h2 { font-family: var(--font-h); font-weight: 800; line-height: 1.2; color: var(--navy); }
+        h3,h4 { font-family: var(--font-s); font-weight: 600; line-height: 1.2; color: var(--navy); }
+
+
+        .nav__logo-text {
+            display: flex;
+            flex-direction: column;
+            gap: .1rem;
+        }
+        .nav__logo-name {
+            font-family: 'Inter', sans-serif;
+            font-weight: 800;
+            font-size: 1.9rem;
+            color: var(--navy);
+            letter-spacing: .03em;
+            line-height: 1;
+        }
+        .nav__logo-sub {
+            font-family: 'Open Sans', sans-serif;
+            font-weight: 400;
+            font-size: .72rem;
+            color: var(--gray-500);
+            line-height: 1.35;
+            letter-spacing: .01em;
+        }
+        .nav__logo {
+            gap: .65rem;
+        }
+        
+        .skip-link {
+            position: absolute; top: -100%; left: 1rem;
+            background: var(--teal); color: #fff;
+            padding: .5rem 1rem; border-radius: 0 0 var(--radius) var(--radius);
+            font-weight: 700; z-index: 9999;
+        }
+        .skip-link:focus { top: 0; }
+
+        
+        .container { max-width: 1180px; margin: 0 auto; padding: 0 1.5rem; }
+        section { padding: 5rem 0; }
+
+        
+        .nav {
+            position: sticky; top: 0; z-index: 100;
+            background: rgba(255,255,255,.96);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--gray-200);
+        }
+        .nav__inner {
+            display: flex; align-items: center; justify-content: space-between;
+            height: 96px; gap: 1rem;
+        }
+        .nav__logo {
+            display: flex; align-items: center;
+        }
+        .nav__logo-img {
+            height: 80px;
+            width: auto;
+            object-fit: contain;
+            display: block;
+        }
+        .nav__links {
+            display: flex; align-items: center; gap: .25rem;
+        }
+        .nav__links a {
+            font-size: .85rem; font-weight: 600; padding: .45rem .9rem;
+            border-radius: 6px; text-transform: uppercase; letter-spacing: .04em;
+            color: var(--gray-700); transition: color var(--transition), background var(--transition);
+        }
+        .nav__links a:hover { color: var(--navy); background: var(--ice); }
+        .nav__cta {
+            background: var(--amber) !important; color: #fff !important;
+            border-radius: 50px !important; padding: .5rem 1.2rem !important;
+        }
+        .nav__cta:hover { background: #d47c00 !important; }
+        .nav__toggle {
+            display: none; border: none; background: none; cursor: pointer;
+            color: var(--navy); font-size: 1.4rem; padding: .3rem;
+        }
+
+        
+        .hero {
+            position: relative; min-height: 620px;
+            display: flex; align-items: center;
+            background: linear-gradient(135deg, #008899 0%, var(--navy) 55%, #0A3A69 100%);
+            overflow: hidden;
+        }
+        .hero__bg {
+            position: absolute; inset: 0;
+            background-image: url('https://images.pexels.com/photos/8353803/pexels-photo-8353803.jpeg');
+            background-size: cover; background-position: center;
+            opacity: .18;
+        }
+        .hero__blueprint {
+            position: absolute; inset: 0; opacity: .07;
+            background-image:
+                linear-gradient(var(--teal) 1px, transparent 1px),
+                linear-gradient(90deg, var(--teal) 1px, transparent 1px);
+            background-size: 60px 60px;
+        }
+        .hero__content {
+            position: relative; z-index: 2;
+            padding: 5rem 0;
+        }
+        .hero__badge {
+            display: inline-flex; align-items: center; gap: .5rem;
+            background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.25);
+            color: #fff; font-size: .8rem; font-weight: 600; text-transform: uppercase;
+            letter-spacing: .08em; padding: .35rem .9rem; border-radius: 50px;
+            margin-bottom: 1.5rem;
+        }
+        .hero__badge i { color: var(--amber); }
+        .hero h1 {
+            color: #fff; font-size: clamp(2rem, 5vw, 3.5rem);
+            max-width: 780px; margin-bottom: 1rem;
+        }
+        .hero h1 em { color: var(--amber); font-style: normal; }
+        .hero__sub {
+            color: rgba(255,255,255,.8); font-size: 1.15rem;
+            max-width: 580px; margin-bottom: .75rem; font-style: italic;
+        }
+        .hero__full-name {
+            color: rgba(255,255,255,.55); font-size: .9rem; margin-bottom: 2.5rem;
+        }
+        .hero__actions { display: flex; gap: 1rem; flex-wrap: wrap; }
+        .btn {
+            display: inline-flex; align-items: center; gap: .5rem;
+            font-family: var(--font-h); font-weight: 700; font-size: .9rem;
+            padding: .85rem 2rem; border-radius: 50px; cursor: pointer;
+            transition: transform var(--transition), box-shadow var(--transition), background var(--transition);
+            border: none;
+        }
+        .btn:hover   { transform: translateY(-2px); }
+        .btn--primary { background: var(--amber); color: #fff; box-shadow: 0 4px 20px rgba(240,142,0,.4); }
+        .btn--primary:hover { background: #d47c00; box-shadow: 0 8px 28px rgba(240,142,0,.5); }
+        .btn--outline { background: transparent; color: #fff; border: 2px solid rgba(255,255,255,.6); }
+        .btn--outline:hover { background: rgba(255,255,255,.1); border-color: #fff; }
+        .btn--navy { background: var(--navy); color: #fff; box-shadow: 0 4px 20px rgba(0,51,102,.3); }
+        .btn--navy:hover { background: var(--navy-d); }
+
+        
+        .section-label {
+            display: inline-block; font-size: .78rem; font-weight: 700;
+            text-transform: uppercase; letter-spacing: .1em;
+            color: var(--teal); margin-bottom: .75rem;
+        }
+        .section-title {
+            font-size: clamp(1.6rem, 3.5vw, 2.4rem);
+            color: var(--navy); margin-bottom: 1rem;
+        }
+        .section-lead {
+            color: var(--gray-500); font-size: 1.05rem; max-width: 640px;
+        }
+        .text-center { text-align: center; }
+        .text-center .section-lead { margin: 0 auto; }
+
+        
+        .divider { width: 48px; height: 4px; background: var(--teal); border-radius: 2px; margin: 1rem 0 1.5rem; }
+        .text-center .divider { margin: 1rem auto 1.5rem; }
+
+        
+        .about { background: var(--white); }
+        .about__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+        .about__img {
+            border-radius: var(--radius); overflow: hidden;
+            box-shadow: var(--shadow-lg); position: relative;
+        }
+        .about__img img { width: 100%; height: 400px; object-fit: cover; }
+        .about__badge {
+            position: absolute; bottom: 1.5rem; left: 1.5rem;
+            background: var(--navy); color: #fff; padding: .75rem 1.25rem;
+            border-radius: var(--radius); font-size: .85rem; font-weight: 600;
+        }
+        .about__badge strong { display: block; font-size: 1.4rem; font-family: var(--font-h); }
+        .about__features { display: flex; flex-direction: column; gap: 1.25rem; margin-top: 2rem; }
+        .feature-row {
+            display: flex; align-items: flex-start; gap: 1rem;
+            padding: 1rem 1.25rem; border-radius: var(--radius);
+            background: var(--gray-50); border-left: 4px solid var(--teal);
+            transition: box-shadow var(--transition);
+        }
+        .feature-row:hover { box-shadow: var(--shadow); }
+        .feature-row__icon { color: var(--teal); font-size: 1.3rem; margin-top: .1rem; flex-shrink: 0; }
+        .feature-row h4 { font-size: 1rem; color: var(--navy); margin-bottom: .2rem; }
+        .feature-row p  { font-size: .9rem; color: var(--gray-500); }
+
+        
+        .mv { background: var(--gray-50); }
+        .mv__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+        .mv__card {
+            background: var(--white); border-radius: var(--radius);
+            padding: 2.5rem; box-shadow: var(--shadow);
+            border-top: 5px solid var(--navy);
+            transition: transform var(--transition), box-shadow var(--transition);
+        }
+        .mv__card--vision { border-top-color: var(--teal); }
+        .mv__card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+        .mv__icon { font-size: 2rem; margin-bottom: 1rem; }
+        .mv__card--mision  .mv__icon { color: var(--navy); }
+        .mv__card--vision  .mv__icon { color: var(--teal); }
+        .mv__card h3 { font-size: 1.35rem; margin-bottom: .75rem; }
+        .mv__card p  { color: var(--gray-500); font-size: .97rem; }
+
+        
+        .pillars { background: var(--navy); }
+        .pillars .section-title,
+        .pillars .section-label { color: #fff; }
+        .pillars .section-lead  { color: rgba(255,255,255,.65); }
+        .pillars .divider       { background: var(--amber); }
+        .pillars__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 3rem; }
+        .pillar-card {
+            background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.12);
+            border-radius: var(--radius); padding: 2rem;
+            transition: background var(--transition), transform var(--transition);
+        }
+        .pillar-card:hover { background: rgba(255,255,255,.13); transform: translateY(-4px); }
+        .pillar-card__icon {
+            width: 56px; height: 56px; border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 1.4rem; margin-bottom: 1.25rem;
+        }
+        .pillar-card:nth-child(1) .pillar-card__icon { background: rgba(0,200,156,.25); color: #00C89C; }
+        .pillar-card:nth-child(2) .pillar-card__icon { background: rgba(240,142,0,.25); color: #F08E00; }
+        .pillar-card:nth-child(3) .pillar-card__icon { background: rgba(255,255,255,.15); color: #a5c8e8; }
+        .pillar-card h3 { color: #fff; font-size: 1.1rem; margin-bottom: .6rem; }
+        .pillar-card p  { color: rgba(255,255,255,.6); font-size: .9rem; }
+
+        
+        .sectors { background: var(--white); }
+        .sectors__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 3rem; }
+        .sector-card {
+            border-radius: var(--radius); padding: 2.5rem;
+            box-shadow: var(--shadow);
+        }
+        .sector-card--pub { background: var(--navy); color: #fff; }
+        .sector-card--priv{ background: var(--ice); }
+        .sector-card__head {
+            display: flex; align-items: center; gap: 1rem;
+            margin-bottom: 1.5rem; padding-bottom: 1.25rem;
+            border-bottom: 1px solid rgba(255,255,255,.2);
+        }
+        .sector-card--priv .sector-card__head { border-bottom-color: var(--gray-200); }
+        .sector-card__head i { font-size: 1.5rem; }
+        .sector-card--pub  .sector-card__head i { color: var(--amber); }
+        .sector-card--priv .sector-card__head i { color: var(--teal); }
+        .sector-card h3 { font-size: 1.1rem; }
+        .sector-card--pub h3 { color: #fff; }
+        .sector-card__sub { font-size: .78rem; opacity: .6; text-transform: uppercase; letter-spacing: .05em; }
+        .sector-list li {
+            display: flex; align-items: flex-start; gap: .7rem;
+            padding: .55rem 0; font-size: .92rem;
+            border-bottom: 1px solid rgba(255,255,255,.08);
+        }
+        .sector-card--priv .sector-list li { border-bottom-color: var(--gray-200); }
+        .sector-list li:last-child { border-bottom: none; }
+        .sector-list li i { font-size: .85rem; margin-top: .2rem; flex-shrink: 0; }
+        .sector-card--pub  .sector-list li i { color: var(--amber); }
+        .sector-card--priv .sector-list li i { color: var(--teal); }
+        .sector-card--pub  .sector-list li { color: rgba(255,255,255,.85); }
+
+        
+        .services { background: var(--gray-50); }
+        .services__grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.75rem; margin-top: 3rem; }
+        .service-card {
+            background: var(--white); border-radius: var(--radius);
+            overflow: hidden; box-shadow: var(--shadow);
+            display: flex; flex-direction: column;
+            transition: transform var(--transition), box-shadow var(--transition);
+        }
+        .service-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); }
+        .service-card__bar { height: 5px; }
+        .service-card:nth-child(1) .service-card__bar { background: var(--teal); }
+        .service-card:nth-child(2) .service-card__bar { background: var(--amber); }
+        .service-card:nth-child(3) .service-card__bar { background: var(--navy); }
+        .service-card__body { padding: 2rem; flex: 1; display: flex; flex-direction: column; }
+        .service-card__num {
+            font-size: .75rem; font-weight: 700; letter-spacing: .1em;
+            text-transform: uppercase; color: var(--gray-500); margin-bottom: .75rem;
+        }
+        .service-card h3 { font-size: 1.15rem; color: var(--navy); margin-bottom: .75rem; }
+        .service-card p  { font-size: .92rem; color: var(--gray-500); margin-bottom: 1.25rem; }
+        .service-card__items { flex: 1; }
+        .service-card__items li {
+            display: flex; align-items: flex-start; gap: .6rem;
+            font-size: .88rem; color: var(--gray-700); padding: .35rem 0;
+        }
+        .service-card__items li i { font-size: .85rem; color: var(--teal); margin-top: .2rem; flex-shrink: 0; }
+        .service-card__cta {
+            display: inline-flex; align-items: center; gap: .4rem;
+            margin-top: 1.5rem; font-size: .88rem; font-weight: 700;
+            color: var(--teal); transition: gap var(--transition);
+        }
+        .service-card:hover .service-card__cta { gap: .75rem; }
+
+        
+        .cta-band {
+            background: linear-gradient(135deg, var(--amber) 0%, #d47c00 100%);
+            padding: 4rem 0; text-align: center;
+        }
+        .cta-band h2 { color: #fff; font-size: clamp(1.5rem, 3vw, 2.2rem); margin-bottom: .75rem; }
+        .cta-band p  { color: rgba(255,255,255,.8); font-size: 1.05rem; margin-bottom: 2rem; }
+        .cta-band .btn--outline { border-color: rgba(255,255,255,.7); }
+
+        
+        .convenios { background: var(--white); }
+        .convenios__intro { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+        .convenios__img { border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow-lg); }
+        .convenios__img img { width: 100%; height: 380px; object-fit: cover; }
+
+        
+        .cycle { background: var(--gray-50); }
+        .cycle__steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; margin-top: 3rem; }
+        .step-card {
+            background: var(--white); border-radius: var(--radius); padding: 1.75rem;
+            box-shadow: var(--shadow); text-align: center;
+            position: relative;
+            transition: transform var(--transition), box-shadow var(--transition);
+        }
+        .step-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+        .step-card__num {
+            width: 48px; height: 48px; border-radius: 50%;
+            background: var(--navy); color: #fff;
+            font-family: var(--font-h); font-weight: 800; font-size: 1.1rem;
+            display: flex; align-items: center; justify-content: center;
+            margin: 0 auto 1rem;
+        }
+        .step-card:nth-child(2) .step-card__num { background: var(--teal); }
+        .step-card:nth-child(3) .step-card__num { background: var(--amber); }
+        .step-card:nth-child(4) .step-card__num { background: var(--navy); }
+        .step-card h4 { font-size: 1rem; color: var(--navy); margin-bottom: .5rem; }
+        .step-card p  { font-size: .85rem; color: var(--gray-500); }
+
+        
+        .benefits { background: var(--navy); }
+        .benefits .section-title,
+        .benefits .section-label { color: #fff; }
+        .benefits .section-lead  { color: rgba(255,255,255,.65); }
+        .benefits .divider       { background: var(--amber); }
+        .benefits__grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.25rem; margin-top: 3rem; }
+        .benefit-card {
+            background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.12);
+            border-radius: var(--radius); padding: 1.75rem;
+            transition: background var(--transition), transform var(--transition);
+        }
+        .benefit-card:hover { background: rgba(255,255,255,.13); transform: translateY(-4px); }
+        .benefit-card__icon { font-size: 1.75rem; margin-bottom: 1rem; color: var(--amber); }
+        .benefit-card:nth-child(2) .benefit-card__icon { color: #00C89C; }
+        .benefit-card:nth-child(3) .benefit-card__icon { color: #90e0b0; }
+        .benefit-card:nth-child(4) .benefit-card__icon { color: #F08E00; }
+        .benefit-card:nth-child(5) .benefit-card__icon { color: #ffe08a; }
+        .benefit-card:nth-child(6) .benefit-card__icon { color: #c4b5fd; }
+        .benefit-card h4 { color: #fff; font-size: 1rem; margin-bottom: .5rem; }
+        .benefit-card p  { color: rgba(255,255,255,.55); font-size: .88rem; }
+
+        
+        .contact { background: var(--gray-50); }
+        .contact__card {
+            background: var(--white); border-radius: calc(var(--radius)*2);
+            box-shadow: var(--shadow-lg); overflow: hidden;
+            display: grid; grid-template-columns: 2fr 3fr;
+        }
+        .contact__info { background: var(--navy); padding: 3rem; color: #fff; }
+        .contact__info h2 { color: #fff; font-size: 1.6rem; margin-bottom: .75rem; }
+        .contact__info p  { color: rgba(255,255,255,.7); margin-bottom: 2rem; font-size: .95rem; }
+        .contact__detail { display: flex; align-items: flex-start; gap: .85rem; margin-bottom: 1rem; }
+        .contact__detail i { color: var(--amber); font-size: 1rem; margin-top: .2rem; flex-shrink: 0; }
+        .contact__detail span { font-size: .92rem; color: rgba(255,255,255,.8); }
+        .contact__form  { padding: 3rem; }
+        .contact__form h3 { font-size: 1.3rem; color: var(--navy); margin-bottom: 1.75rem; }
+        .form-group { margin-bottom: 1.1rem; }
+        .form-group label {
+            display: block; font-size: .82rem; font-weight: 600;
+            color: var(--gray-700); margin-bottom: .35rem; text-transform: uppercase; letter-spacing: .04em;
+        }
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%; padding: .75rem 1rem;
+            border: 1.5px solid var(--gray-200); border-radius: var(--radius);
+            font-family: var(--font-b); font-size: .95rem; color: var(--gray-700);
+            background: var(--gray-50);
+            transition: border-color var(--transition), box-shadow var(--transition);
+            outline: none;
+        }
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            border-color: var(--teal);
+            box-shadow: 0 0 0 3px rgba(0,127,163,.15);
+            background: var(--white);
+        }
+        .form-group textarea { resize: vertical; min-height: 110px; }
+        .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+        .form-submit { width: 100%; margin-top: .5rem; }
+
+        
+        footer {
+            background: var(--navy); color: rgba(255,255,255,.6);
+            padding: 3.5rem 0 2rem;
+        }
+        .footer__grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 3rem; margin-bottom: 3rem; }
+        .footer__brand { font-family: var(--font-h); font-size: 1.75rem; font-weight: 800; color: #fff; margin-bottom: .5rem; }
+        .footer__tagline { font-style: italic; font-size: .88rem; color: rgba(255,255,255,.4); margin-bottom: 1.25rem; }
+        .footer__social { display: flex; gap: .75rem; }
+        .footer__social a {
+            width: 38px; height: 38px; border-radius: 50%;
+            background: rgba(255,255,255,.08); color: rgba(255,255,255,.7);
+            display: flex; align-items: center; justify-content: center; font-size: 1rem;
+            transition: background var(--transition), color var(--transition);
+        }
+        .footer__social a:hover { background: var(--teal); color: #fff; }
+        .footer__col h5 { color: #fff; font-size: .85rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; margin-bottom: 1rem; }
+        .footer__col li { margin-bottom: .5rem; }
+        .footer__col a { font-size: .88rem; color: rgba(255,255,255,.5); transition: color var(--transition); }
+        .footer__col a:hover { color: #fff; }
+        .footer__bottom {
+            border-top: 1px solid rgba(255,255,255,.1);
+            padding-top: 1.75rem; display: flex; justify-content: space-between; align-items: center;
+            flex-wrap: wrap; gap: .5rem;
+        }
+        .footer__bottom p { font-size: .82rem; }
+
+        
+        @media (max-width: 768px) {
+            .nav__links  { display: none; flex-direction: column; position: absolute; top: 96px; left: 0; right: 0; background: #fff; padding: 1rem 1.5rem 1.5rem; border-bottom: 1px solid var(--gray-200); gap: .25rem; }
+            .nav__links.open { display: flex; }
+            .nav__toggle { display: block; }
+            .nav__links a { padding: .65rem .75rem; border-radius: 8px; }
+        }
+
+        
+        @media (max-width: 900px) {
+            .about__grid, .convenios__intro, .contact__card { grid-template-columns: 1fr; }
+            .contact__card { display: flex; flex-direction: column; }
+            .mv__grid { grid-template-columns: 1fr; }
+            .pillars__grid { grid-template-columns: 1fr 1fr; }
+            .sectors__grid { grid-template-columns: 1fr; }
+            .services__grid { grid-template-columns: 1fr 1fr; }
+            .cycle__steps { grid-template-columns: 1fr 1fr; }
+            .benefits__grid { grid-template-columns: 1fr 1fr; }
+            .footer__grid { grid-template-columns: 1fr 1fr; }
+            .about__img img { height: 300px; }
+        }
+        @media (max-width: 600px) {
+            section { padding: 3.5rem 0; }
+            .pillars__grid, .services__grid, .cycle__steps, .benefits__grid { grid-template-columns: 1fr; }
+            .hero__actions { flex-direction: column; }
+            .footer__grid  { grid-template-columns: 1fr; }
+            .form-row      { grid-template-columns: 1fr; }
+            .footer__bottom{ flex-direction: column; text-align: center; }
+        }
+
+        
+        :focus-visible {
+            outline: 3px solid var(--teal); outline-offset: 3px; border-radius: 4px;
+        }
+
+        
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after { transition-duration: .01ms !important; }
+            html { scroll-behavior: auto; }
+        }
+    </style>
+
+    <!-- Structured Data JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "CINSDEI",
+      "alternateName": "Centro de Investigación de Soluciones para el Desarrollo Empresarial e Industrial",
+      "url": "https://www.cinsdei.org",
+      "logo": "https://www.cinsdei.org/logo.png",
+      "description": "Asesoría, capacitación e investigación para el sector público y privado.",
+      "email": "contacto@cinsdei.org",
+      "telephone": "+52-000-000-0000",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Ciudad de México",
+        "addressCountry": "MX"
+      },
+      "sameAs": []
+    }
+    </script>
+</head>
+<body>
+
+    <!-- Skip to main content (Accessibility) -->
+    <a href="#main" class="skip-link">Saltar al contenido principal</a>
+
+    <!-- ── NAVEGACIÓN ── -->
+    <nav class="nav" role="navigation" aria-label="Navegación principal">
+        <div class="container">
+            <div class="nav__inner">
+                <a href="#inicio" class="nav__logo" aria-label="CINSDEI - Inicio">
+                    <img src="data:image/png;base64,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" alt="Isotipo CINSDEI" class="nav__logo-img">
+                    <span class="nav__logo-text">
+                        <span class="nav__logo-name">CINSDEI</span>
+                        <span class="nav__logo-sub">Centro de Investigación de Soluciones<br>para el Desarrollo Empresarial e Industrial</span>
+                    </span>
+                </a>
+                <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Abrir menú">
+                    <i class="fas fa-bars" aria-hidden="true"></i>
+                </button>
+                <ul class="nav__links" id="navLinks" role="list">
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#sectores">Sectores</a></li>
+                    <li><a href="#convenios">Convenios</a></li>
+                    <li><a href="#contacto" class="nav__cta">Agendar diagnóstico</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ── HERO ── -->
+    <header id="inicio" role="banner">
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero__bg" role="presentation" aria-hidden="true"></div>
+            <div class="hero__blueprint" role="presentation" aria-hidden="true"></div>
+            <div class="container">
+                <div class="hero__content">
+                    <div class="hero__badge" aria-label="Investigación aplicada">
+                        <i class="fas fa-flask" aria-hidden="true"></i>
+                        Investigación Aplicada · Sector Público y Privado
+                    </div>
+                    <h1 id="hero-title">
+                        Soluciones Estratégicas para el<br>
+                        <em>Desarrollo Empresarial e Industrial</em>
+                    </h1>
+                    <p class="hero__sub">"Desarrollando ideas, investigando soluciones."</p>
+                    <p class="hero__full-name">Centro de Investigación de Soluciones para el Desarrollo Empresarial e Industrial</p>
+                    <div class="hero__actions">
+                        <a href="#contacto" class="btn btn--primary">
+                            <i class="fas fa-rocket" aria-hidden="true"></i>
+                            Iniciar mi proyecto
+                        </a>
+                        <a href="#servicios" class="btn btn--outline">
+                            <i class="fas fa-th-large" aria-hidden="true"></i>
+                            Ver nuestras soluciones
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </header>
+
+    <!-- ── MAIN ── -->
+    <main id="main">
+
+        <!-- ── NOSOTROS ── -->
+        <section id="nosotros" class="about" aria-labelledby="about-title">
+            <div class="container">
+                <div class="about__grid">
+                    <div class="about__img">
+                        <img src="https://images.pexels.com/photos/7352527/pexels-photo-7352527.jpeg"
+                             alt="Equipo de investigadores de CINSDEI colaborando en proyectos" width="800" height="400" loading="lazy" decoding="async">
+                        <div class="about__badge">
+                            <strong>2+ Sectores</strong>
+                            público y privado
+                        </div>
+                    </div>
+                    <div class="about__text">
+                        <span class="section-label">¿Quiénes somos?</span>
+                        <h2 class="section-title" id="about-title">El puente entre el conocimiento avanzado y el éxito operativo</h2>
+                        <div class="divider" aria-hidden="true"></div>
+                        <p class="section-lead">
+                            En CINSDEI transformamos los desafíos complejos en ventajas competitivas a través de la <strong>investigación aplicada</strong>. Somos una organización dedicada al desarrollo de soluciones y educación innovadora para el sector público y privado, a través de la investigación continua y la capacitación constante.
+                        </p>
+                        <div class="about__features" role="list">
+                            <div class="feature-row" role="listitem">
+                                <i class="fas fa-microscope feature-row__icon" aria-hidden="true"></i>
+                                <div>
+                                    <h4>Rigor Científico</h4>
+                                    <p>Metodologías validadas que aseguran la efectividad de cada proyecto.</p>
+                                </div>
+                            </div>
+                            <div class="feature-row" role="listitem">
+                                <i class="fas fa-cogs feature-row__icon" aria-hidden="true"></i>
+                                <div>
+                                    <h4>Agilidad Industrial</h4>
+                                    <p>Implementación directa en procesos operativos reales del sector público y privado.</p>
+                                </div>
+                            </div>
+                            <div class="feature-row" role="listitem">
+                                <i class="fas fa-chart-line feature-row__icon" aria-hidden="true"></i>
+                                <div>
+                                    <h4>Escalabilidad</h4>
+                                    <p>Soluciones diseñadas para crecer junto con su organización y región.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── MISIÓN & VISIÓN ── -->
+        <section class="mv" aria-labelledby="mv-title">
+            <div class="container">
+                <div class="text-center">
+                    <span class="section-label">Nuestra esencia</span>
+                    <h2 class="section-title" id="mv-title">Misión y Visión Estratégica</h2>
+                    <div class="divider" aria-hidden="true"></div>
+                </div>
+                <div class="mv__grid" style="margin-top:2.5rem;">
+                    <article class="mv__card mv__card--mision" aria-labelledby="mision-title">
+                        <div class="mv__icon" aria-hidden="true"><i class="fas fa-bullseye"></i></div>
+                        <h3 id="mision-title">Misión</h3>
+                        <p>Brindar asesoría y capacitación de calidad, desarrollando soluciones creativas a problemas del sector público y privado, a través de nuestras investigaciones y experiencias. Generamos conocimiento útil que impacta directamente en la calidad de vida y el desarrollo humano regional.</p>
+                    </article>
+                    <article class="mv__card mv__card--vision" aria-labelledby="vision-title">
+                        <div class="mv__icon" aria-hidden="true"><i class="fas fa-binoculars"></i></div>
+                        <h3 id="vision-title">Visión Estratégica</h3>
+                        <p>Ser reconocido como un centro de investigación regional, vinculado al desarrollo social, tecnológico y de MIPyMES. Nuestra investigación no busca solo el lucro, sino el progreso colectivo a través de alianzas estratégicas con instituciones y empresas de vanguardia.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── PILARES DE IMPACTO ── -->
+        <section class="pillars" aria-labelledby="pillars-title">
+            <div class="container">
+                <div class="text-center">
+                    <span class="section-label">Nuestro enfoque</span>
+                    <h2 class="section-title" id="pillars-title">Pilares de Nuestro Impacto</h2>
+                    <div class="divider" aria-hidden="true"></div>
+                    <p class="section-lead">Tres ejes estratégicos que guían cada proyecto e intervención que realizamos.</p>
+                </div>
+                <div class="pillars__grid" role="list">
+                    <article class="pillar-card" role="listitem" aria-labelledby="pilar1">
+                        <div class="pillar-card__icon" aria-hidden="true"><i class="fas fa-seedling"></i></div>
+                        <h3 id="pilar1">Financiación y Crecimiento (MIPyMES)</h3>
+                        <p>Incentivamos el acceso al financiamiento para la investigación, innovación tecnológica y desarrollo de micro, pequeñas y medianas empresas.</p>
+                    </article>
+                    <article class="pillar-card" role="listitem" aria-labelledby="pilar2">
+                        <div class="pillar-card__icon" aria-hidden="true"><i class="fas fa-brain"></i></div>
+                        <h3 id="pilar2">Emprendimiento y Tecnología</h3>
+                        <p>Promovemos programas federales que apoyan el emprendimiento y el desarrollo de tecnologías, gestionando recursos para impulsar el desarrollo económico y social municipal.</p>
+                    </article>
+                    <article class="pillar-card" role="listitem" aria-labelledby="pilar3">
+                        <div class="pillar-card__icon" aria-hidden="true"><i class="fas fa-handshake"></i></div>
+                        <h3 id="pilar3">Bienestar y Sector Público</h3>
+                        <p>Promovemos el conocimiento científico aplicado para el bienestar social y el fortalecimiento del sector público y privado en beneficio de las comunidades.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── ECOSISTEMA POR SECTOR ── -->
+        <section id="sectores" class="sectors" aria-labelledby="sectors-title">
+            <div class="container">
+                <div class="text-center">
+                    <span class="section-label">A quién servimos</span>
+                    <h2 class="section-title" id="sectors-title">Ecosistema de Soluciones por Sector</h2>
+                    <div class="divider" aria-hidden="true"></div>
+                    <p class="section-lead">Nuestras capacidades se adaptan a las necesidades específicas de cada sector, con resultados tangibles y medibles.</p>
+                </div>
+                <div class="sectors__grid">
+                    <article class="sector-card sector-card--pub" aria-labelledby="pub-title">
+                        <div class="sector-card__head">
+                            <i class="fas fa-landmark" aria-hidden="true"></i>
+                            <div>
+                                <h3 id="pub-title">Sector Público</h3>
+                                <span class="sector-card__sub">Municipios e Instituciones</span>
+                            </div>
+                        </div>
+                        <ul class="sector-list" role="list">
+                            <li><i class="fas fa-check-circle" aria-hidden="true"></i><span>Gestión de recursos para desarrollo económico y social.</span></li>
+                            <li><i class="fas fa-check-circle" aria-hidden="true"></i><span>Fortalecimiento institucional y de procesos administrativos.</span></li>
+                            <li><i class="fas fa-check-circle" aria-hidden="true"></i><span>Desarrollo regional y bienestar social.</span></li>
+                            <li><i class="fas fa-check-circle" aria-hidden="true"></i><span>Capacitación especializada al sector público.</span></li>
+                        </ul>
+                    </article>
+                    <article class="sector-card sector-card--priv" aria-labelledby="priv-title">
+                        <div class="sector-card__head">
+                            <i class="fas fa-industry" aria-hidden="true"></i>
+                            <div>
+                                <h3 id="priv-title">Sector Privado</h3>
+                                <span class="sector-card__sub">MIPyMES y Emprendedores</span>
+                            </div>
+                        </div>
+                        <ul class="sector-list" role="list">
+                            <li><i class="fas fa-check-circle" aria-hidden="true"></i><span>Acceso a financiamiento para innovación tecnológica.</span></li>
+                            <li><i class="fas fa-check-circle" aria-hidden="true"></i><span>Desarrollo de software y mejoramiento de procesos productivos.</span></li>
+                            <li><i class="fas fa-check-circle" aria-hidden="true"></i><span>Protección legal de la propiedad intelectual.</span></li>
+                            <li><i class="fas fa-check-circle" aria-hidden="true"></i><span>Desarrollo de habilidades emprendedoras.</span></li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── SERVICIOS ── -->
+        <section id="servicios" class="services" aria-labelledby="services-title">
+            <div class="container">
+                <div class="text-center">
+                    <span class="section-label">Lo que hacemos</span>
+                    <h2 class="section-title" id="services-title">Nuestro Ecosistema de Servicios Profesionales</h2>
+                    <div class="divider" aria-hidden="true"></div>
+                    <p class="section-lead">Tres líneas de servicio integradas que cubren el ciclo completo: desde la investigación hasta la implementación operativa.</p>
+                </div>
+                <div class="services__grid">
+                    <!-- I+D -->
+                    <article class="service-card" aria-labelledby="s1-title">
+                        <div class="service-card__bar" aria-hidden="true"></div>
+                        <div class="service-card__body">
+                            <span class="service-card__num">Servicio 01</span>
+                            <h3 id="s1-title">Investigación y Desarrollo (I+D)</h3>
+                            <p>Transformamos la tecnología en ventaja competitiva. Arquitectura de software a medida, automatización y optimización de sistemas industriales complejos.</p>
+                            <ul class="service-card__items" role="list">
+                                <li><i class="fas fa-check" aria-hidden="true"></i><span><strong>Desarrollo de software:</strong> Herramientas tecnológicas a la medida de su negocio.</span></li>
+                                <li><i class="fas fa-check" aria-hidden="true"></i><span><strong>Mejoramiento de procesos:</strong> Optimización de flujos productivos y administrativos.</span></li>
+                                <li><i class="fas fa-check" aria-hidden="true"></i><span><strong>Fortalecimiento público:</strong> Investigación aplicada para modernizar la gestión gubernamental.</span></li>
+                            </ul>
+                            <a href="#contacto" class="service-card__cta" aria-label="Solicitar detalles sobre Investigación y Desarrollo">
+                                Solicitar detalles <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+                    <!-- Educación -->
+                    <article class="service-card" aria-labelledby="s2-title">
+                        <div class="service-card__bar" aria-hidden="true"></div>
+                        <div class="service-card__body">
+                            <span class="service-card__num">Servicio 02</span>
+                            <h3 id="s2-title">Capacitación y Educación</h3>
+                            <p>Elevando las capacidades del talento humano. Programas formativos de alto nivel diseñados bajo estándares de vanguardia para el sector público y privado.</p>
+                            <ul class="service-card__items" role="list">
+                                <li><i class="fas fa-check" aria-hidden="true"></i><span><strong>Educación profesional:</strong> Programas formativos de alto nivel.</span></li>
+                                <li><i class="fas fa-check" aria-hidden="true"></i><span><strong>Certificación de oficios:</strong> Validación formal de habilidades técnicas y operativas.</span></li>
+                                <li><i class="fas fa-check" aria-hidden="true"></i><span><strong>Capacitación especializada:</strong> Cursos diseñados para las necesidades del sector.</span></li>
+                            </ul>
+                            <a href="#contacto" class="service-card__cta" aria-label="Ver catálogo de capacitaciones">
+                                Ver catálogo <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+                    <!-- Asesoría -->
+                    <article class="service-card" aria-labelledby="s3-title">
+                        <div class="service-card__bar" aria-hidden="true"></div>
+                        <div class="service-card__body">
+                            <span class="service-card__num">Servicio 03</span>
+                            <h3 id="s3-title">Asesoría Profesional (Soluciones Aplicadas)</h3>
+                            <p>Llevando la teoría a la práctica en el territorio. Consultoría estratégica y gestión de proyectos para el sector público y privado con resultados tangibles.</p>
+                            <ul class="service-card__items" role="list">
+                                <li><i class="fas fa-check" aria-hidden="true"></i><span><strong>Asesorías multidisciplinarias:</strong> Perspectivas integrales para problemas complejos.</span></li>
+                                <li><i class="fas fa-check" aria-hidden="true"></i><span><strong>Desarrollo regional:</strong> Estrategias para el crecimiento económico y social.</span></li>
+                                <li><i class="fas fa-check" aria-hidden="true"></i><span><strong>Elaboración de proyectos:</strong> Estructuración técnica y financiera para garantizar viabilidad.</span></li>
+                            </ul>
+                            <a href="#contacto" class="service-card__cta" aria-label="Agendar diagnóstico de Soluciones Aplicadas">
+                                Agendar diagnóstico <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── CTA BAND ── -->
+        <section class="cta-band" aria-label="Llamada a la acción principal">
+            <div class="container">
+                <h2>¿Listo para construir la próxima solución juntos?</h2>
+                <p>Nuestro equipo está preparado para investigar la mejor solución para su organización.</p>
+                <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+                    <a href="#contacto" class="btn btn--outline" style="color:#fff;border-color:rgba(255,255,255,.7);">
+                        <i class="fas fa-calendar-check" aria-hidden="true"></i>
+                        Agendar diagnóstico gratuito
+                    </a>
+                    <a href="#servicios" class="btn" style="background:#fff;color:var(--amber);font-family:var(--font-h);font-weight:700;">
+                        Explorar servicios
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── CONVENIOS ── -->
+        <section id="convenios" class="convenios" aria-labelledby="conv-title">
+            <div class="container">
+                <div class="convenios__intro">
+                    <div class="convenios__img">
+                        <img src="https://images.pexels.com/photos/27086170/pexels-photo-27086170.jpeg"
+                             alt="Jóvenes profesionales colaborando en proyectos reales de CINSDEI" width="800" height="380" loading="lazy">
+                    </div>
+                    <div>
+                        <span class="section-label">Alianzas estratégicas</span>
+                        <h2 class="section-title" id="conv-title">Alianzas que Transforman el Futuro</h2>
+                        <div class="divider" aria-hidden="true"></div>
+                        <p style="color:var(--gray-500);font-size:.97rem;margin-bottom:1.5rem;">
+                            A través de nuestros convenios estratégicos facilitamos la <strong>integración de jóvenes talentos al campo laboral</strong>. Creamos espacios de residencias profesionales y primer empleo especializado para fortalecer el relevo generacional en la industria.
+                        </p>
+                        <p style="color:var(--gray-500);font-size:.97rem;margin-bottom:2rem;">
+                            Nuestros convenios generan un ciclo virtuoso de valor que beneficia a instituciones educativas, empresas y a la sociedad en su conjunto, con impacto medible en el desarrollo regional.
+                        </p>
+                        <a href="#contacto" class="btn btn--navy">
+                            <i class="fas fa-handshake" aria-hidden="true"></i>
+                            Conocer cómo aliarse con CINSDEI
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── CICLO DE VALOR ── -->
+        <section class="cycle" aria-labelledby="cycle-title">
+            <div class="container">
+                <div class="text-center">
+                    <span class="section-label">Nuestro proceso</span>
+                    <h2 class="section-title" id="cycle-title">El Ciclo de Valor de Nuestros Convenios</h2>
+                    <div class="divider" aria-hidden="true"></div>
+                    <p class="section-lead">Cuatro pasos que aseguran resultados concretos y relaciones de largo plazo.</p>
+                </div>
+                <div class="cycle__steps" role="list">
+                    <article class="step-card" role="listitem" aria-labelledby="step1">
+                        <div class="step-card__num" aria-hidden="true">1</div>
+                        <h4 id="step1">Intercambio de Conocimientos</h4>
+                        <p>Enriquecimiento de capacidades bilaterales entre CINSDEI y la organización aliada.</p>
+                    </article>
+                    <article class="step-card" role="listitem" aria-labelledby="step2">
+                        <div class="step-card__num" aria-hidden="true">2</div>
+                        <h4 id="step2">Integración de Talento Joven</h4>
+                        <p>Estadías y prácticas profesionales en proyectos reales con impacto tangible.</p>
+                    </article>
+                    <article class="step-card" role="listitem" aria-labelledby="step3">
+                        <div class="step-card__num" aria-hidden="true">3</div>
+                        <h4 id="step3">Fomento a la Investigación</h4>
+                        <p>Apoyo a proyectos de investigación internos y externos con recursos y metodología.</p>
+                    </article>
+                    <article class="step-card" role="listitem" aria-labelledby="step4">
+                        <div class="step-card__num" aria-hidden="true">4</div>
+                        <h4 id="step4">Consolidación y Protección</h4>
+                        <p>Fortalecimiento emprendedor y protección legal de la propiedad intelectual generada.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── BENEFICIOS DE CONVENIOS ── -->
+        <section class="benefits" aria-labelledby="benefits-title">
+            <div class="container">
+                <div class="text-center">
+                    <span class="section-label">Por qué asociarse</span>
+                    <h2 class="section-title" id="benefits-title">Finalidad y Beneficios de los Convenios</h2>
+                    <div class="divider" aria-hidden="true"></div>
+                    <p class="section-lead">Seis ventajas concretas que obtienen nuestros aliados estratégicos.</p>
+                </div>
+                <div class="benefits__grid" role="list">
+                    <article class="benefit-card" role="listitem" aria-labelledby="b1">
+                        <div class="benefit-card__icon" aria-hidden="true"><i class="fas fa-search"></i></div>
+                        <h4 id="b1">Investigación Conjunta</h4>
+                        <p>Apoyo a proyectos de investigación internos y externos con metodología científica aplicada.</p>
+                    </article>
+                    <article class="benefit-card" role="listitem" aria-labelledby="b2">
+                        <div class="benefit-card__icon" aria-hidden="true"><i class="fas fa-lightbulb"></i></div>
+                        <h4 id="b2">Oferta Científica</h4>
+                        <p>Fomento y promoción de la educación y oferta científica de vanguardia para su organización.</p>
+                    </article>
+                    <article class="benefit-card" role="listitem" aria-labelledby="b3">
+                        <div class="benefit-card__icon" aria-hidden="true"><i class="fas fa-sync-alt"></i></div>
+                        <h4 id="b3">Sinergia Bilateral</h4>
+                        <p>Intercambio de conocimientos para enriquecer las capacidades de ambas partes en proyectos reales.</p>
+                    </article>
+                    <article class="benefit-card" role="listitem" aria-labelledby="b4">
+                        <div class="benefit-card__icon" aria-hidden="true"><i class="fas fa-user-graduate"></i></div>
+                        <h4 id="b4">Inclusión Laboral</h4>
+                        <p>Integración de jóvenes al campo laboral mediante el desarrollo de proyectos, estadías y prácticas profesionales.</p>
+                    </article>
+                    <article class="benefit-card" role="listitem" aria-labelledby="b5">
+                        <div class="benefit-card__icon" aria-hidden="true"><i class="fas fa-rocket"></i></div>
+                        <h4 id="b5">Gen Emprendedor</h4>
+                        <p>Fortalecimiento y desarrollo de habilidades emprendedoras en el capital humano de su región.</p>
+                    </article>
+                    <article class="benefit-card" role="listitem" aria-labelledby="b6">
+                        <div class="benefit-card__icon" aria-hidden="true"><i class="fas fa-shield-alt"></i></div>
+                        <h4 id="b6">Seguridad Legal (IP)</h4>
+                        <p>Protección legal de la propiedad intelectual de todos los desarrollos e innovaciones generadas.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── CONTACTO ── -->
+        <section id="contacto" class="contact" aria-labelledby="contact-title">
+            <div class="container">
+                <div class="text-center" style="margin-bottom:3rem;">
+                    <span class="section-label">Hablemos</span>
+                    <h2 class="section-title" id="contact-title">Inicie su proyecto hoy</h2>
+                    <div class="divider" aria-hidden="true"></div>
+                    <p class="section-lead">Construyamos la próxima solución juntos. Estamos listos para investigar la mejor alternativa para su organización.</p>
+                </div>
+                <div class="contact__card">
+                    <div class="contact__info" role="complementary" aria-label="Información de contacto">
+                        <h2>¿Por qué elegirnos?</h2>
+                        <p>Somos el puente entre el conocimiento científico y el resultado operativo. No solo investigamos — implementamos.</p>
+                        <div class="contact__detail">
+                            <i class="fas fa-envelope" aria-hidden="true"></i>
+                            <span>contacto@cinsdei.org</span>
+                        </div>
+                        <div class="contact__detail">
+                            <i class="fas fa-phone" aria-hidden="true"></i>
+                            <span>+52 (000) 000-0000</span>
+                        </div>
+                        <div class="contact__detail">
+                            <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                            <span>Centro de Innovación, Ciudad de México</span>
+                        </div>
+                        <div style="margin-top:2rem;padding:1.25rem;background:rgba(255,255,255,.1);border-radius:var(--radius);">
+                            <p style="font-size:.88rem;color:rgba(255,255,255,.8);margin:0;">
+                                <i class="fas fa-clock" aria-hidden="true" style="color:var(--amber);margin-right:.5rem;"></i>
+                                Respuesta en menos de 24 horas hábiles.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="contact__form">
+                        <h3>Cuéntenos sobre su proyecto</h3>
+                        <form action="#" method="POST" novalidate aria-label="Formulario de contacto">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="nombre">Nombre completo <span aria-hidden="true">*</span></label>
+                                    <input type="text" id="nombre" name="nombre" placeholder="Ej. Juan Rodríguez" required autocomplete="name">
+                                </div>
+                                <div class="form-group">
+                                    <label for="organizacion">Organización</label>
+                                    <input type="text" id="organizacion" name="organizacion" placeholder="Nombre de su empresa o institución" autocomplete="organization">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Correo electrónico <span aria-hidden="true">*</span></label>
+                                <input type="email" id="email" name="email" placeholder="correo@organizacion.com" required autocomplete="email">
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="sector">Sector</label>
+                                    <select id="sector" name="sector">
+                                        <option value="">Seleccione su sector</option>
+                                        <option>Sector Público (Municipio/Institución)</option>
+                                        <option>MIPyME</option>
+                                        <option>Emprendedor/Startup</option>
+                                        <option>Institución Educativa</option>
+                                        <option>Otro</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="servicio">Área de interés</label>
+                                    <select id="servicio" name="servicio">
+                                        <option value="">Seleccione un servicio</option>
+                                        <option>Investigación y Desarrollo (I+D)</option>
+                                        <option>Capacitación y Educación</option>
+                                        <option>Asesoría Profesional</option>
+                                        <option>Convenio / Alianza Estratégica</option>
+                                        <option>Otro</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="mensaje">Descripción del requerimiento <span aria-hidden="true">*</span></label>
+                                <textarea id="mensaje" name="mensaje" placeholder="Cuéntenos brevemente el desafío o proyecto en mente..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn--primary form-submit">
+                                <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                                Enviar solicitud
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ── FOOTER ── -->
+    <footer role="contentinfo">
+        <div class="container">
+            <div class="footer__grid">
+                <div>
+                    <div class="footer__brand">CINSDEI</div>
+                    <p class="footer__tagline">Desarrollando ideas, investigando soluciones.</p>
+                    <p style="font-size:.85rem;color:rgba(255,255,255,.4);margin-bottom:1.25rem;max-width:300px;">
+                        Centro de Investigación de Soluciones para el Desarrollo Empresarial e Industrial.
+                    </p>
+                    <div class="footer__social" role="list" aria-label="Redes sociales">
+                        <a href="#" role="listitem" aria-label="LinkedIn de CINSDEI" rel="noopener noreferrer">
+                            <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+                        </a>
+                        <a href="#" role="listitem" aria-label="Twitter de CINSDEI" rel="noopener noreferrer">
+                            <i class="fab fa-twitter" aria-hidden="true"></i>
+                        </a>
+                        <a href="mailto:contacto@cinsdei.org" role="listitem" aria-label="Correo de CINSDEI">
+                            <i class="fas fa-envelope" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+                <nav aria-label="Navegación del footer — Servicios">
+                    <ul class="footer__col">
+                        <li><h5>Servicios</h5></li>
+                        <li><a href="#servicios">Investigación y Desarrollo</a></li>
+                        <li><a href="#servicios">Capacitación y Educación</a></li>
+                        <li><a href="#servicios">Asesoría Profesional</a></li>
+                        <li><a href="#convenios">Convenios Estratégicos</a></li>
+                    </ul>
+                </nav>
+                <nav aria-label="Navegación del footer — Empresa">
+                    <ul class="footer__col">
+                        <li><h5>Empresa</h5></li>
+                        <li><a href="#nosotros">Quiénes somos</a></li>
+                        <li><a href="#sectores">Sectores que atendemos</a></li>
+                        <li><a href="#convenios">Alianzas y convenios</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2026 CINSDEI — Todos los derechos reservados.</p>
+                <p style="font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;">Desarrollando ideas, investigando soluciones.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ── SCRIPTS ── -->
+    <script>
+        // Mobile nav toggle
+        const toggle = document.getElementById('navToggle');
+        const links  = document.getElementById('navLinks');
+        toggle.addEventListener('click', () => {
+            const open = links.classList.toggle('open');
+            toggle.setAttribute('aria-expanded', open);
+            toggle.querySelector('i').className = open ? 'fas fa-times' : 'fas fa-bars';
+        });
+        // Close on link click
+        links.querySelectorAll('a').forEach(a => {
+            a.addEventListener('click', () => {
+                links.classList.remove('open');
+                toggle.setAttribute('aria-expanded', 'false');
+                toggle.querySelector('i').className = 'fas fa-bars';
+            });
+        });
+        // Smooth scroll with reduced-motion fallback
+        document.querySelectorAll('a[href^="#"]').forEach(a => {
+            a.addEventListener('click', e => {
+                const target = document.querySelector(a.getAttribute('href'));
+                if (target) {
+                    e.preventDefault();
+                    target.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+                    target.focus({ preventScroll: true });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
